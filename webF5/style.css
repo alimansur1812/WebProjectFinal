@@ -1,0 +1,119 @@
+body {
+    font-family: cursive;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5; 
+    color: #333333; 
+}
+
+.header {
+    background-color: #333333; 
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.footer1 {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #cdcccc; 
+    color: black;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    border-top: 1px solid black;
+}
+.footer2 {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #cdcccc; 
+    color: black;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    border-top: 1px solid black;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 30px;
+    margin: 10px 0;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 20px;
+    text-align: center;
+}
+
+.button1 {
+    background-color: #333333; 
+    color: white;
+}
+
+.button1:hover {
+    background-color: #555555;
+}
+
+.button2 {
+    background-color: #cccccc; 
+    color: #333333;
+    margin-top: 20px;
+}
+
+.button2:hover {
+    background-color: #bbbbbb;
+}
+
+.input {
+    margin-bottom: 20px;
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-size: 20px;
+    background-color: #ffffff;
+    color: #333333;
+    box-sizing: border-box;
+}
+
+.container-box {
+    border: 1px solid #d3d1d1;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.result {
+    margin-top: 30px;
+    padding: 15px;
+    background-color: #e0dfdf; 
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 20px;
+    font-family: monospace;
+    text-align: center;
+}
+
+.info {
+    padding-left: 15px;
+    margin: 15px 0;
+    background-color: #f0f0f0;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
